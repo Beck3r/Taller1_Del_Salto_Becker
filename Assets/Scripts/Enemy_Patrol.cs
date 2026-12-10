@@ -5,7 +5,7 @@ public class Enemy_Patrol : MonoBehaviour
 
     [Header("AJUSTES DE MOVIMIENTO")]
     public float speed = 3f;
-    private bool movingRight = false;
+    private bool movingRight = true;
 
     [Header("DETECTORES")]
     public Transform GroundCheck;
@@ -18,12 +18,14 @@ public class Enemy_Patrol : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        
     }
 
     // Update is called once per frame
     void Update()
     {
         rb.velocity = new Vector2(movingRight ? speed : -speed, rb.velocity.y);
+
         Vector2 direction = movingRight ? Vector2.right : Vector2.left;
         RaycastHit2D isGroundAhead = Physics2D.Raycast(GroundCheck.position, Vector2.down, distanceToGround, groundLayer);
 

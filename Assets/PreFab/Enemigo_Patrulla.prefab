@@ -117,7 +117,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4656658513182322354, guid: 221674cd6bb988745b977d69bd423a8b, type: 3}
+  m_Sprite: {fileID: -8296385383580801948, guid: fe9ae85b52a2ec7429f92a035263fec8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -191,8 +191,8 @@ BoxCollider2D:
   m_Offset: {x: -0.0000038146973, y: 0.02699852}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.6875, y: 2}
+    pivot: {x: 0.4910843, y: 0.37518084}
+    oldSize: {x: 1.92, y: 1.92}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -236,7 +236,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy_Patrol
   speed: 3
   GroundCheck: {fileID: 5415935068519823044}
-  distanceToGround: 3
+  distanceToGround: 0.6
   distanceToWall: 1.5
   groundLayer:
     serializedVersion: 2
